@@ -1,0 +1,124 @@
+
+
+
+.menu{
+
+   background-color: orange;
+}
+
+.menu ul {
+
+margin: 5px;
+
+
+}
+
+.menu ul li{
+
+    display: flex;
+
+}
+
+.menu ul li{
+
+display:inline-block;
+
+}
+
+
+.menu ul li a {
+
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+    border: 1px solid black;
+    border-right: 1px solid;
+}
+
+.menu ul li a :hover{
+
+
+
+color: rgb(0, 0, 0);
+
+
+}
+
+
+p{
+border: 1px solid black;
+background-color: aquamarine;
+    width: 600px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    
+}
+
+
+.icon{
+
+background-color: beige;
+font-size: 45px;
+position: relative;
+top: -20px;
+padding: 20px;
+border: 1px solid black;
+
+margin: -1px;
+
+}
+.copy{
+background-color: gray;
+
+height: 200px;
+text-align: center;
+
+width: 500px;
+margin: -1px;
+}
+
+
+
+*{
+
+background-color: rgb(226, 229, 234);
+font-size: 15px;
+margin: 3px;
+padding: 5px;
+}
+
+h3{
+font-size: 20px;
+
+text-align: center;
+
+}
+
+
+.form1{
+
+background-color: rgb(224, 35, 54);
+color: rgb(15, 162, 86);
+
+text-align: center;
+font-size: 10px;
+margin: 0 auto;
+border-radius: 10px;
+}
+
+.close{
+background-color: red;
+
+width: 8pxpx;
+border: 1px solid black;
+
+border-radius: 5px;
+justify-content: center;
+align-items: center;
+position: absolute;
+padding: 12px;
+top: -10px;
+right:-10px
+
+}
